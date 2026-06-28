@@ -1,18 +1,13 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
-
 package com.mycompany.proyectofinal_ed;
+
 import javax.swing.JOptionPane;
 
-/**
- *
- * @author valer
- */
 public class ProyectoFinal_ED {
 
     public static void main(String[] args) {
         int opcion;
+
+        GestionLlegadaPacientes gestion = new GestionLlegadaPacientes();
 
         JOptionPane.showMessageDialog(null, "Bienvenido al sistema");
 
@@ -21,7 +16,7 @@ public class ProyectoFinal_ED {
             opcion = Integer.parseInt(JOptionPane.showInputDialog(menu));
 
             if (opcion == 1) {
-                JOptionPane.showMessageDialog(null, "");
+                gestion.mostrarMenu();
             } else if (opcion == 2) {
                 JOptionPane.showMessageDialog(null, "");
             } else if (opcion == 3) {
@@ -29,8 +24,6 @@ public class ProyectoFinal_ED {
             } else {
                 JOptionPane.showMessageDialog(null, "Opcion inválida. Intente de nuevo.");
             }
-
         } while (opcion != 3);
     }
-    }
-
+}
